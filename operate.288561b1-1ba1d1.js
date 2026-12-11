@@ -10,10 +10,7 @@
 const CACHE_NAME = "my-portal-shell-v1";
 
 const APP_SHELL = [
-  "./",
-  "./index.html",
-  "./manifest.webmanifest",
-  "./favicon.svg"
+  "./frame-good-data.svg",
 ];
 
 self.addEventListener("install", (event) => {
